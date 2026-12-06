@@ -1,0 +1,16 @@
+From: buyer@sample-facilities.test
+Subject: Request for quotation - electrical items
+Date: 2026-12-01
+
+Dear team,
+
+We need prices for:
+- 10 rolls copper cable 4mm (100m)
+- 40 x 32A circuit breakers
+- LED panel 60x60 - qty 75
+- 4-way extension cords 5m, 20 pcs
+- Solar inverter 5kW - 2 units
+
+Thanks,
+Omar
+Sample Facilities Management (fictional)
