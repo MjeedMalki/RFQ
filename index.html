@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RFQ Automation</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 40px 20px; line-height: 1.6; color: #1f2933; }
+  h1 { margin-bottom: 4px; }
+  .sub { color: #52606d; margin-top: 0; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e4e7eb; font-size: 14px; color: #52606d; }
+  a { color: #0b69a3; }
+</style>
+</head>
+<body>
+<h1>RFQ Automation</h1>
+<p class="sub">Turns Request for Quotation (RFQ) emails into priced draft quotations.</p>
+
+<h2>What it does</h2>
+<p>Customers send RFQs by email in free text, each written differently. RFQ Automation reads these emails in the owner's own Gmail inbox, extracts the requested items and quantities, matches them to the product catalog, checks stock, calculates prices with 15% VAT, and prepares a draft quotation reply.</p>
+<p><strong>Nothing is sent automatically.</strong> Every quotation is saved as a Gmail draft for a person to review and send, and any line the system is unsure about is flagged for review.</p>
+
+<h2>How it works</h2>
+<ol>
+  <li>Reads new RFQ emails in the owner's Gmail inbox.</li>
+  <li>Extracts items and quantities (Arabic and English).</li>
+  <li>Matches items to catalog products and checks stock.</li>
+  <li>Calculates prices and VAT.</li>
+  <li>Creates a draft reply with the quotation attached, ready for review.</li>
+</ol>
+<p>The system runs on the owner's own server. It is a private tool used by its owner only.</p>
+
+<footer>
+  <a href="privacy.html">Privacy Policy</a> &middot; Contact: <a href="mailto:mjeed.malki.0@gmail.com">mjeed.malki.0@gmail.com</a>
+</footer>
+</body>
+</html>
